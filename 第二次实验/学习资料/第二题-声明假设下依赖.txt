@@ -1,0 +1,6 @@
+I,P,E,W,N,C,L,Q,D
+I->P,W,L,Q,D
+P->E
+E->P
+W->N,C
+W,L->I
